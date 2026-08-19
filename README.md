@@ -1,21 +1,122 @@
 [![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=24150915)
 # Programming with Python: Capstone - Social Media Analytics
 
-In this project, we analyzed a dataset comprising social media messages (tweets and Facebook posts) from United States politicians in 2013, spanning two days. We parsed the labels and text of the messages to add additional data on hashtag use, message sentiment, and poster identification, which can be used to compare politicians across several vectors.
+# Social Media Analytics
 
-In the first section, we organized the data by adding several additional columns to the dataframe to include information on name, location, position, sentiment, and hashtags, which we parsed from some of the text contained in the original CSV. This reformatting made the analysis easier in the following stage.
+## 📌 Project Overview
 
-In the second section, we dived deeper into actually analyzing the social media messages in the CSV. We have filtered data by information about the poster and did different analyses on hashtags and sentiments to compare the positive and negative feelings on various topics between different politicians. We also explored which hashtags are most popular and what their average sentiments are.
+This project analyzes social media messages such as **Twitter tweets and Facebook posts** shared by United States politicians in 2013.
 
-### Note:
-To keep the starter file from becoming too crowded, all the tests have been moved to the file social_tests.py. The functions in this file are called at the bottom of social.py. 
+The project uses **Python and Pandas** to clean, organize, and analyze social media data based on **politician information, hashtags, and message sentiment**.
 
-##### Data Source Used: kaggle
-### Python Components and Library used: 
-Library: This project uses the Pandas library for data analysis.
+The main goal is to identify patterns in social media activity and compare politicians based on their communication, hashtag usage, and positive or negative sentiment.
 
-Core Components: Data, Variables, Expressions and Statements
+## 🎯 Objectives
 
-Control Flow of Program: Functions, Conditionals, Loops, Recursion and Classes
+* Clean and organize the social media dataset.
+* Extract useful information from message labels and text.
+* Identify politicians and their related details.
+* Analyze hashtag usage and popularity.
+* Calculate and compare message sentiment.
+* Filter and analyze posts based on different politicians.
+* Discover trends and patterns in social media messages.
 
-Organization of data into new structures: Lists, Sets, Dictionaries and Objects
+## 📊 Dataset
+
+**Source:** Kaggle
+
+The dataset contains social media messages posted by United States politicians during **2013**, covering a period of two days.
+
+The data includes information related to:
+
+* Social media messages
+* Politician details
+* Location
+* Political position
+* Hashtags
+* Sentiment
+
+## 🔍 Project Workflow
+
+### 1. Data Preparation
+
+The original dataset is processed using Pandas. Additional columns are created by extracting information from the existing labels and message text.
+
+The processed data includes:
+
+* Name
+* Location
+* Position
+* Sentiment
+* Hashtags
+
+### 2. Data Analysis
+
+The prepared dataset is analyzed to understand social media behavior.
+
+The analysis includes:
+
+* Comparing politicians
+* Filtering posts by politician information
+* Finding popular hashtags
+* Studying hashtag sentiment
+* Comparing positive and negative messages
+* Identifying sentiment patterns across politicians
+
+## 🛠️ Technologies Used
+
+* **Python**
+* **Pandas**
+* **Jupyter Notebook**
+* **Kaggle Dataset**
+
+## 🧩 Python Concepts Used
+
+This project demonstrates several Python programming concepts:
+
+* Variables
+* Data types
+* Expressions and statements
+* Functions
+* Conditional statements
+* Loops
+* Recursion
+* Classes and objects
+* Lists
+* Sets
+* Dictionaries
+
+## 📚 Key Learning Outcomes
+
+Through this project, we learned how to:
+
+* Work with real-world datasets.
+* Perform data cleaning and transformation.
+* Extract meaningful information from text data.
+* Use Pandas for data analysis.
+* Analyze sentiment and hashtags.
+* Compare data across different categories.
+* Organize data using Python data structures.
+
+## 📁 Project Structure
+
+```text
+Social-Media-Analytics/
+│
+├── social.py
+├── social_tests.py
+├── dataset.csv
+└── README.md
+```
+
+## 🚀 Conclusion
+
+The Social Media Analytics project demonstrates how **Python and Pandas** can be used to transform raw social media data into meaningful insights. By analyzing politicians, hashtags, and sentiment, the project provides a better understanding of social media communication patterns.
+
+## 👨‍💻 Author
+
+**G.T. Vasanthaprabhu**
+
+**GitHub:** Vasanthaprabhu7
+
+
